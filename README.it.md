@@ -129,4 +129,4 @@ Alexio — Alexandru-Ionuț Chiuță. Dal piè di pagina l'applicazione rimanda 
 
 ## Riepilogo
 
-Exploratorii Eco è un'enciclopedia del naturalista da campo in lingua romena, in un unico file: 20 sezioni, calcolatori (indice di Shannon–Wiener, locatore Maidenhead, azimut, gradiente termico, carbonio), un diario di campo con esportazione/importazione JSON, un quiz e certificati firmati generati in locale (ECDSA). Non usa alcuna archiviazione del browser (lo stato si perde al ricaricamento se non viene esportato) e non effettua richieste di rete, tranne una verifica facoltativa dell'integrità del file. Rilasciata con licenza MIT.
+Exploratorii Eco è un'enciclopedia del naturalista da campo in lingua romena, in un unico file: 20 sezioni, calcolatori (indice di Shannon–Wiener, locatore Maidenhead, azimut, gradiente termico, carbonio), un diario di campo con esportazione/importazione JSON, un quiz e certificati firmati generati in locale (ECDSA). Non usa alcuna archiviazione del browser (lo stato si perde al ricaricamento se non viene esportato) e non effettua richieste di rete, tranne una verifica facoltativa dell'integrità del file. Rilasciata con licenza Apache-2.0.

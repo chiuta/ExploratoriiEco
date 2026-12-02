@@ -129,4 +129,4 @@ Alexio — Alexandru-Ionuț Chiuță. Az alkalmazás a láblécből a Centrul ST
 
 ## Összefoglaló
 
-Az Exploratorii Eco egyfájlos, román nyelvű terepi természetbúvár-enciklopédia: 20 szakasz, számológépek (Shannon–Wiener-index, Maidenhead-lokátor, azimut, hőmérsékleti gradiens, szén), terepi napló JSON-exporttal/-importtal, kvíz, valamint helyben létrehozott aláírt tanúsítványok (ECDSA). Nem használ böngészőtárolót (az állapot újratöltéskor elvész, ha nem exportálják), és nem indít hálózati kéréseket, kivéve egy opcionális fájlintegritás-ellenőrzést. MIT licenc alatt.
+Az Exploratorii Eco egyfájlos, román nyelvű terepi természetbúvár-enciklopédia: 20 szakasz, számológépek (Shannon–Wiener-index, Maidenhead-lokátor, azimut, hőmérsékleti gradiens, szén), terepi napló JSON-exporttal/-importtal, kvíz, valamint helyben létrehozott aláírt tanúsítványok (ECDSA). Nem használ böngészőtárolót (az állapot újratöltéskor elvész, ha nem exportálják), és nem indít hálózati kéréseket, kivéve egy opcionális fájlintegritás-ellenőrzést. Apache-2.0 licenc alatt.
