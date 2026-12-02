@@ -66,7 +66,7 @@ Descarga `index.html` y ábrelo en un navegador. La aplicación funciona sin int
 
 ## Licencia
 
-MIT — consulta el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 — consulta el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 ## Auditoría
 

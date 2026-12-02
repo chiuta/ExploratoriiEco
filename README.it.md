@@ -66,7 +66,7 @@ Scarica `index.html` e aprilo in un browser. L'applicazione funziona senza Inter
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Apache-2.0 — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 ## Audit
 

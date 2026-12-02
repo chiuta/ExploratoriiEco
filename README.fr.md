@@ -66,7 +66,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. L'application foncti
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
+Apache-2.0 — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
 
 ## Audit
 
@@ -129,4 +129,4 @@ Alexio — Alexandru-Ionuț Chiuță. Depuis le pied de page, l'application renv
 
 ## Résumé
 
-Exploratorii Eco est une encyclopédie du naturaliste de terrain en roumain, en un seul fichier : 20 sections, calculateurs (indice de Shannon–Wiener, locator Maidenhead, azimut, gradient thermique, carbone), un carnet de terrain avec export/import JSON, un test, et des certificats signés générés localement (ECDSA). Elle n'utilise aucun stockage du navigateur (l'état est perdu au rechargement sauf export) et ne fait aucune requête réseau, hormis une vérification facultative de l'intégrité du fichier. Sous licence MIT.
+Exploratorii Eco est une encyclopédie du naturaliste de terrain en roumain, en un seul fichier : 20 sections, calculateurs (indice de Shannon–Wiener, locator Maidenhead, azimut, gradient thermique, carbone), un carnet de terrain avec export/import JSON, un test, et des certificats signés générés localement (ECDSA). Elle n'utilise aucun stockage du navigateur (l'état est perdu au rechargement sauf export) et ne fait aucune requête réseau, hormis une vérification facultative de l'intégrité du fichier. Sous licence Apache-2.0.

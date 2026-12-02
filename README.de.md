@@ -66,7 +66,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Die App funktioniert
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0 — siehe Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
 
 ## Audit
 
@@ -129,4 +129,4 @@ Alexio — Alexandru-Ionuț Chiuță. Aus der Fußzeile verweist die App auf das
 
 ## Zusammenfassung
 
-Exploratorii Eco ist eine rumänischsprachige Enzyklopädie für Feldnaturforscher in einer einzigen Datei: 20 Abschnitte, Rechner (Shannon-Wiener-Index, Maidenhead-Locator, Peilung, Temperaturgradient, Kohlenstoff), ein Feldjournal mit JSON-Export/-Import, ein Quiz und lokal erzeugte signierte Zertifikate (ECDSA). Sie nutzt keinen Browserspeicher (der Zustand geht beim Neuladen verloren, wenn er nicht exportiert wird) und stellt keine Netzwerkanfragen außer einer optionalen Prüfung der Dateiintegrität. Lizenziert unter MIT.
+Exploratorii Eco ist eine rumänischsprachige Enzyklopädie für Feldnaturforscher in einer einzigen Datei: 20 Abschnitte, Rechner (Shannon-Wiener-Index, Maidenhead-Locator, Peilung, Temperaturgradient, Kohlenstoff), ein Feldjournal mit JSON-Export/-Import, ein Quiz und lokal erzeugte signierte Zertifikate (ECDSA). Sie nutzt keinen Browserspeicher (der Zustand geht beim Neuladen verloren, wenn er nicht exportiert wird) und stellt keine Netzwerkanfragen außer einer optionalen Prüfung der Dateiintegrität. Lizenziert unter Apache-2.0.

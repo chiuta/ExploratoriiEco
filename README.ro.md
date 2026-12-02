@@ -68,7 +68,7 @@ Descarcă `index.html` și deschide-l în browser. Aplicația funcționează fă
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 ## Audit
 
@@ -131,4 +131,4 @@ Alexio — Alexandru-Ionuț Chiuță. Aplicația trimite din subsol la Centrul S
 
 ## Rezumat
 
-Exploratorii Eco este o enciclopedie a naturalistului de teren într-un singur fișier, în limba română: 20 de secțiuni, calculatoare (indicele Shannon–Wiener, localizator Maidenhead, azimut, gradient termic, carbon), un jurnal de teren cu export/import JSON, un test și certificate semnate generate local (ECDSA). Nu folosește stocarea browserului (starea se pierde la reîncărcare dacă nu este exportată) și nu face cereri de rețea, cu excepția unei verificări opționale a integrității fișierului. Licență MIT.
+Exploratorii Eco este o enciclopedie a naturalistului de teren într-un singur fișier, în limba română: 20 de secțiuni, calculatoare (indicele Shannon–Wiener, localizator Maidenhead, azimut, gradient termic, carbon), un jurnal de teren cu export/import JSON, un test și certificate semnate generate local (ECDSA). Nu folosește stocarea browserului (starea se pierde la reîncărcare dacă nu este exportată) și nu face cereri de rețea, cu excepția unei verificări opționale a integrității fișierului. Licență Apache-2.0.
