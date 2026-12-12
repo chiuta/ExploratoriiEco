@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "exploratoriieco",
   "name": "EXPLORATORII ECO — Enciclopedia exploratorului de teren",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
-  "description": "Enciclopedie de teren, într-un singur fișier și fără internet: 20 de secțiuni, cu 14 taxoni, 14 tipuri de urme, 12 chemări, 12 plante și 18 animale de teren, 13 parcuri naționale, un glosar de 70 de termeni și 65 de întrebări de quiz cu repetiție spațiată; 9 calculatoare și unelte (Shannon–Wiener, Maidenhead, azimut și distanță, răcirea aerului cu altitudinea, carbon, răsărit/apus și fază lunară, Beaufort, densitate pe transect) și un jurnal de teren exportabil.",
+  "version": "2.1.5",
+  "updated": "2026-12-13",
+  "description": "Enciclopedie de teren într-un singur fișier, fără internet: ghid de natură, quiz cu repetiție spațiată, calculatoare și jurnal de observații exportabil.",
   "egress": [],
   "permissions": [
     "geolocation",
@@ -21,8 +21,8 @@
     "exploratoriieco.jurnal-v1",
     "exploratoriieco.lang"
   ],
-  "sizeBytes": 1637062,
-  "sha256": "f58339725758939ac00b54faf99bb686e3cd4a2da529d707816ade94a2b7d086",
+  "sizeBytes": 1638362,
+  "sha256": "9e13df9bc81c79f0f95c7215a44f6af72c7789f90fb7a44b1094bd72740f647e",
   "csp": {
     "present": true,
     "directives": {
