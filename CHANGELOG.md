@@ -1,5 +1,10 @@
 # Jurnal de modificări — Exploratorii Eco
 
+## Unreleased (claude/improve-2026-12)
+
+- Nou: căutare în jurnalul de teren (§13) după specie, loc, comportament, note sau dată, fără diacritice și fără diferență de majuscule; contor anunțat (`role=status`); texte în 8 limbi. Test: `tests/journal-filter.test.mjs`.
+
+
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
 ## 2.1.5 — 2026-12-13
