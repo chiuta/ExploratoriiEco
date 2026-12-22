@@ -21,13 +21,13 @@
     "exploratoriieco.jurnal-v1",
     "exploratoriieco.lang"
   ],
-  "sizeBytes": 1670890,
-  "sha256": "96a97f9b665c97c877bc4399742d9caec84a44a7823c639155ee8991a2c2097b",
+  "sizeBytes": 1673328,
+  "sha256": "2dc4fe45036930ac7e5dc5496669832ac11330129b4713b2d68b72c60bb7399d",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×12",
+      "script-src": "sha256×13",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "data: blob:",
